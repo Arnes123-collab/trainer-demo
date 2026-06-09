@@ -1,7 +1,8 @@
 export default function Home() {
   return (
-    <div>
+    <main style={{ padding: "40px", fontFamily: "Arial" }}>
       <h1>TRAINER TEMPLATE WORKS</h1>
-    </div>
+      <p>Главная страница работает на Vercel.</p>
+    </main>
   );
 }

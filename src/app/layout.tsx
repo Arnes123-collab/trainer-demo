@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+// @ts-ignore: Ignore missing type declarations for global CSS import
 import "./globals.css";
 
 export const metadata: Metadata = {
